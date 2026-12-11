@@ -1,6 +1,6 @@
 # Node.js 26.13.1 on Intel macOS 12
 
-Standalone Node.js for Monterey, including npm and npx. Temporal is disabled in this build. [Download](https://github.com/chromium-macos12-builds/legacy-node/releases/tag/node-v26.13.1-macos12-x64).
+Standalone Node.js for Monterey, including npm and npx. Temporal is disabled in this build. [Download](https://github.com/legacy-macos12-builds/node/releases/tag/node-v26.13.1-macos12-x64).
 
 Extract the archive and add its `bin` directory to PATH for the project that needs it.
 
