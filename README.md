@@ -1,8 +1,10 @@
-# Node.js 26.13.1 on Intel macOS 12
+# Node.js for macOS 12 Monterey
 
-Standalone Node.js for Monterey, including npm and npx. Temporal is disabled in this build. [Download](https://github.com/legacy-macos12-builds/node/releases/tag/node-v26.13.1-macos12-x64).
+Standalone Node.js builds for Intel Macs (x86_64), including npm and npx. These builds can be used as project toolchains for applications such as Brave.
 
-Extract the archive and add its `bin` directory to PATH for the project that needs it.
+[**Download Node.js 26.13.1**](https://github.com/legacy-macos12-builds/node/releases/tag/node-v26.13.1-macos12-x64) · [All Node.js releases](https://github.com/legacy-macos12-builds/node/releases)
+
+Verify the archive against the published SHA-256 checksum, extract it and add its `bin` directory to the project's PATH. Temporal is disabled in this build.
 
 ## Build from source
 
@@ -21,3 +23,7 @@ export LDFLAGS="$CFLAGS"
 make -j12
 make install
 ```
+
+## Related projects
+
+[Brave](https://github.com/legacy-macos12-builds/brave), [Electron](https://github.com/legacy-macos12-builds/electron) · [Stay on Monterey](https://stayonmonterey.fyi/) · [Original combined repository](https://github.com/amstel8/legacy-brave-electron-opengl)
